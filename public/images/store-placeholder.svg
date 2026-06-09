@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#fff7ed"/>
+  <path d="M260 340h680v300H260z" fill="#fed7aa"/>
+  <path d="M220 340h760l-80-160H300z" fill="#ea580c"/>
+  <rect x="510" y="450" width="180" height="190" fill="#7c2d12" opacity=".75"/>
+  <text x="600" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#fff">STORE</text>
+</svg>
